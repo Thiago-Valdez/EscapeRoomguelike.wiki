@@ -6,8 +6,8 @@
 
 
 # Tabla de Contenidos
-## 1 INTRODUCCIÓN 
-### 1.1 Objetivo 
-### 1.2 Alcance 
-## 2 DESCRIPCIÓN DE LA PROPUESTA 
-## 3 APORTES 
+## 2 INTRODUCCIÓN 
+### 2.1 Objetivo 
+### 2.2 Alcance 
+## 3 DESCRIPCIÓN DE LA PROPUESTA 
+## 4 APORTES 

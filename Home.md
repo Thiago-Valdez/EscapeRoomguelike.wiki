@@ -1,9 +1,13 @@
-# Propuesta de tema:
-## Laboratorio de programación 6to año
-## Videojuego Roguelike temática sala de escape
-
-![unnamed](https://github.com/user-attachments/assets/6ddc933f-f413-42e0-8fe9-382b8fad1dc4)
+# PROYECTO ROOMGUELIKE
 
 
 # Integrantes:
 ## Thiago Valdez
+
+
+# Tabla de Contenidos
+## 1 INTRODUCCIÓN 
+### 1.1 Objetivo 
+### 1.2 Alcance 
+## 2 DESCRIPCIÓN DE LA PROPUESTA 
+## 3 APORTES 

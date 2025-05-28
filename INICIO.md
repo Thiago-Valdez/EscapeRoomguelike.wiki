@@ -1,5 +1,7 @@
 # ROOMGUELIKE
 
+Juego Roguelike con temática de escape room futurista para proyecto escolar desarrollado con LibGDX en IntelliJ IDEA
+
 
 # Integrantes:
 

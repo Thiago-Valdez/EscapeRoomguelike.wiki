@@ -30,6 +30,14 @@
 
 ### [2.6 Interfaz](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/DESCRIPCI%C3%93N-DE-LA-PROPUESTA#26-interfaz)
 
-## 3 APORTES
+## 3 TEMAS A INVESTIGAR Y DESARROLLAR
+
+### [3.1 Bibliotecas y Frameworks Específicos para Desarrollo de Juegos](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/APORTES#31-bibliotecas-y-frameworks-espec%C3%ADficos-para-desarrollo-de-juegos)
+
+### [3.2 Assets para su Utilización en el Proyecto](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/APORTES#32-assets-para-su-utilizaci%C3%B3n-en-el-proyecto)
+
+### [3.3 Música y Efectos Sonoros](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/APORTES#33-m%C3%BAsica-y-efectos-sonoros)
+
+### [3.4 Gestión del Proyecto](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/APORTES#34-gesti%C3%B3n-del-proyecto)
 
 ## 4 ESTADO ACTUAL DEL PROYECTO

@@ -1,4 +1,4 @@
-# [Home](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki)
+# [Inicio](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/INICIO)
 
 # [Introducción](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/INTRODUCCI%C3%93N)
 

@@ -11,7 +11,7 @@
 
 ## 1 INTRODUCCIÓN
 
-### 1.1 Objetivo 
+### [1.1 Objetivo](https://github.com/Thiago-Valdez/EscapeRoomguelike/wiki/INTRODUCCI%C3%93N#11-objetivo) 
 
 ### 1.2 Alcance 
 
